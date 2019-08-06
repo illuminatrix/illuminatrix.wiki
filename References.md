@@ -10,3 +10,6 @@ i386 OS devel useful link:
 
 http://www.logix.cz/michal/doc/i386/toc.htm
 
+PCI IDE controller specification:
+
+http://www.bswd.com/pciide.pdf
