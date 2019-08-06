@@ -1,3 +1,7 @@
 List of cool documentation/blogs:
 
 https://github.com/cirosantilli/x86-bare-metal-examples
+
+Bios interface technical reference:
+
+http://classiccomputers.info/down/IBM_PS2/documents/PS2_and_PC_BIOS_Interface_Technical_Reference_Apr87.pdf
