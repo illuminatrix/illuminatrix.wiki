@@ -6,5 +6,5 @@ Bios interface technical reference:
 
 http://classiccomputers.info/down/IBM_PS2/documents/PS2_and_PC_BIOS_Interface_Technical_Reference_Apr87.pdf
 
-i386 useful link:
+i386 OS devel useful link:
 http://www.logix.cz/michal/doc/i386/toc.htm
