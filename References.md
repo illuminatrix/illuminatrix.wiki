@@ -1,15 +1,12 @@
-List of cool documentation/blogs:
+## List of cool documentation/blogs
 
-https://github.com/cirosantilli/x86-bare-metal-examples
+[x86-bare-metal-examples](https://github.com/cirosantilli/x86-bare-metal-examples)
 
-Bios interface technical reference:
+## Bios interface technical reference
+[PS2_and_PC_BIOS_Interface_Technical_Reference_Apr87.pdf](http://classiccomputers.info/down/IBM_PS2/documents/PS2_and_PC_BIOS_Interface_Technical_Reference_Apr87.pdf)
 
-http://classiccomputers.info/down/IBM_PS2/documents/PS2_and_PC_BIOS_Interface_Technical_Reference_Apr87.pdf
+## i386 OS devel useful link
+[i386 Programmer's Manual](http://www.logix.cz/michal/doc/i386/toc.htm)
 
-i386 OS devel useful link:
-
-http://www.logix.cz/michal/doc/i386/toc.htm
-
-PCI IDE controller specification:
-
-http://www.bswd.com/pciide.pdf
+## PCI IDE controller specification
+[pciide.pdf](http://www.bswd.com/pciide.pdf)
