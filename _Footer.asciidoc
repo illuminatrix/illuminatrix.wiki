@@ -1,0 +1,20 @@
+Debug Instructions
+
+1. Run this in one terminal:
+```
+qemu-system-i386 -kernel kernel.bin -curses -serial mon:stdio -s -S
+```
+2. Run gdb in another terminal and you can use this ~/.gdbinit to start with:
+----------------------------
+file kernel.bin
+target remote localhost:1234
+
+layout regs
+
+break _start
+# break *0x7c00
+
+define hook-quit
+  set confirm off
+end
+----------------------------
