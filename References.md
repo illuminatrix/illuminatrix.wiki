@@ -18,4 +18,5 @@
 ## Memory
 ### Segmentation
 https://alex.dzyoba.com/blog/os-segmentation/
+
 https://manybutfinite.com/post/memory-translation-and-segmentation/
