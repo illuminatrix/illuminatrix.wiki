@@ -14,3 +14,8 @@
 
 ## PCI IDE controller specification
 [pciide.pdf](http://www.bswd.com/pciide.pdf)
+
+## Memory
+### Segmentation
+https://alex.dzyoba.com/blog/os-segmentation/
+https://manybutfinite.com/post/memory-translation-and-segmentation/
